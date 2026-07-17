@@ -1,0 +1,16 @@
+class Solution:
+    def isSubsequence(self, s, t):
+        i = 0
+
+        for I in t:
+            if i < len(s) and I == s[i]:
+                i += 1
+
+        return i == len(s)
+
+
+s = "abc"
+t = "ahbgdc"
+
+obj = Solution()
+print(obj.isSubsequence(s, t))
